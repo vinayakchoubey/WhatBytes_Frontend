@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="cotton-hoodie view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <path d="M150 70 Q200 44 250 70 L324 126 L296 184 L264 164 L264 286 L136 286 L136 164 L104 184 L76 126 Z" fill="#1e3a5f"/>
+      <ellipse cx="200" cy="88" rx="34" ry="22" fill="#0f2544"/>
+      <path d="M156 206 H244 L254 258 H146 Z" fill="#162e4d"/>
+      <line x1="186" y1="106" x2="186" y2="150" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+      <line x1="214" y1="106" x2="214" y2="150" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+    
+  </g>
+</svg>

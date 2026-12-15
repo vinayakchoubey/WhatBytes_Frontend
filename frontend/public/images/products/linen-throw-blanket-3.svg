@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="linen-throw-blanket view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <rect x="96" y="96" width="208" height="176" rx="20" fill="#dbeafe" stroke="#93c5fd" stroke-width="3"/>
+      <path d="M96 146 H304 M96 196 H304 M148 96 V272 M200 96 V272 M252 96 V272" stroke="#082243" stroke-width="2" stroke-opacity="0.25"/>
+      <rect x="116" y="116" width="168" height="136" rx="12" fill="#eff6ff" fill-opacity="0.55"/>
+    
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="sunglasses view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <path d="M68 158 L140 120 L146 130 L84 164 Z" fill="#1f242d"/>
+      <path d="M332 158 L260 120 L254 130 L316 164 Z" fill="#1f242d"/>
+      <rect x="74" y="152" width="108" height="72" rx="22" fill="#14181f" stroke="#334155" stroke-width="5"/>
+      <rect x="218" y="152" width="108" height="72" rx="22" fill="#14181f" stroke="#334155" stroke-width="5"/>
+      <path d="M182 172 Q200 160 218 172" stroke="#1f242d" stroke-width="10" stroke-linecap="round"/>
+      <path d="M92 168 L132 208 M236 168 L276 208" stroke="#082243" stroke-width="6" stroke-opacity="0.45" stroke-linecap="round"/>
+    
+  </g>
+</svg>

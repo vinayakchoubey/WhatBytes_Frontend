@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="air-purifier view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <rect x="128" y="64" width="144" height="226" rx="28" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="4"/>
+      <rect x="144" y="168" width="112" height="102" rx="16" fill="#334155"/>
+      <circle cx="200" cy="116" r="24" fill="#ffffff" stroke="#082243" stroke-width="5"/>
+      <circle cx="200" cy="116" r="10" fill="#082243" fill-opacity="0.35"/>
+    
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="smartphone view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <rect x="128" y="42" width="144" height="276" rx="28" fill="#141922" stroke="#475569" stroke-width="4"/>
+      <rect x="138" y="52" width="124" height="256" rx="22" fill="url(#phoneGrad)"/>
+      <defs>
+        <linearGradient id="phoneGrad" x1="138" y1="52" x2="262" y2="308" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#93c5fd"/>
+          <stop offset="50%" stop-color="#1d6fd1"/>
+          <stop offset="100%" stop-color="#082243"/>
+        </linearGradient>
+      </defs>
+      <circle cx="200" cy="68" r="4" fill="#0f172a"/>
+      <path d="M138 180 Q210 130 262 210 L262 308 L138 308 Z" fill="#ffffff" fill-opacity="0.14"/>
+      <rect x="174" y="294" width="52" height="4" rx="2" fill="#ffffff" fill-opacity="0.7"/>
+    
+  </g>
+</svg>

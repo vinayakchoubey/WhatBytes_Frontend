@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="ceramic-mug-set view 2">
+  <rect width="400" height="360" rx="16" fill="#f7faff"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(18, -6) rotate(-6 200 180) scale(0.96)">
+    
+      <path d="M242 154 H264 C280 154 280 202 264 202 H242" stroke="#334155" stroke-width="10" fill="none"/>
+      <rect x="132" y="132" width="112" height="136" rx="18" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+      <ellipse cx="188" cy="132" rx="56" ry="12" fill="#dbeafe" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="150" y="176" width="76" height="18" rx="9" fill="#025cbd" fill-opacity="0.22"/>
+    
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="bluetooth-speaker view 1">
+  <rect width="400" height="360" rx="16" fill="#ffffff"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="">
+    
+      <rect x="134" y="72" width="132" height="218" rx="64" fill="#1e242d"/>
+      <rect x="144" y="84" width="112" height="194" rx="54" fill="#2c3440"/>
+      <circle cx="168" cy="116" r="3" fill="#0f172a"/><circle cx="184" cy="116" r="3" fill="#0f172a"/><circle cx="200" cy="116" r="3" fill="#0f172a"/><circle cx="216" cy="116" r="3" fill="#0f172a"/><circle cx="232" cy="116" r="3" fill="#0f172a"/><circle cx="168" cy="134" r="3" fill="#0f172a"/><circle cx="184" cy="134" r="3" fill="#0f172a"/><circle cx="200" cy="134" r="3" fill="#0f172a"/><circle cx="216" cy="134" r="3" fill="#0f172a"/><circle cx="232" cy="134" r="3" fill="#0f172a"/><circle cx="168" cy="152" r="3" fill="#0f172a"/><circle cx="184" cy="152" r="3" fill="#0f172a"/><circle cx="200" cy="152" r="3" fill="#0f172a"/><circle cx="216" cy="152" r="3" fill="#0f172a"/><circle cx="232" cy="152" r="3" fill="#0f172a"/><circle cx="168" cy="170" r="3" fill="#0f172a"/><circle cx="184" cy="170" r="3" fill="#0f172a"/><circle cx="200" cy="170" r="3" fill="#0f172a"/><circle cx="216" cy="170" r="3" fill="#0f172a"/><circle cx="232" cy="170" r="3" fill="#0f172a"/><circle cx="168" cy="188" r="3" fill="#0f172a"/><circle cx="184" cy="188" r="3" fill="#0f172a"/><circle cx="200" cy="188" r="3" fill="#0f172a"/><circle cx="216" cy="188" r="3" fill="#0f172a"/><circle cx="232" cy="188" r="3" fill="#0f172a"/><circle cx="168" cy="206" r="3" fill="#0f172a"/><circle cx="184" cy="206" r="3" fill="#0f172a"/><circle cx="200" cy="206" r="3" fill="#0f172a"/><circle cx="216" cy="206" r="3" fill="#0f172a"/><circle cx="232" cy="206" r="3" fill="#0f172a"/><circle cx="168" cy="224" r="3" fill="#0f172a"/><circle cx="184" cy="224" r="3" fill="#0f172a"/><circle cx="200" cy="224" r="3" fill="#0f172a"/><circle cx="216" cy="224" r="3" fill="#0f172a"/><circle cx="232" cy="224" r="3" fill="#0f172a"/><circle cx="168" cy="242" r="3" fill="#0f172a"/><circle cx="184" cy="242" r="3" fill="#0f172a"/><circle cx="200" cy="242" r="3" fill="#0f172a"/><circle cx="216" cy="242" r="3" fill="#0f172a"/><circle cx="232" cy="242" r="3" fill="#0f172a"/>
+      <circle cx="200" cy="96" r="6" fill="#0758a9"/>
+    
+  </g>
+</svg>

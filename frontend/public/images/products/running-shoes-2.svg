@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="running-shoes view 2">
+  <rect width="400" height="360" rx="16" fill="#f7faff"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(18, -6) rotate(-6 200 180) scale(0.96)">
+    
+      <path d="M74 242 C90 210 132 182 152 146 L186 156 C206 184 252 198 312 204 C332 206 340 226 332 246 C320 264 275 270 198 270 L94 270 C74 270 66 256 74 242 Z" fill="#2c313a"/>
+      <path d="M76 248 C120 256 218 258 328 238 C332 252 318 268 278 272 C202 276 112 276 80 266 C70 262 72 252 76 248 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+      <path d="M150 154 L176 172 M162 146 L188 164 M174 140 L198 158" stroke="#025cbd" stroke-width="5" stroke-linecap="round"/>
+      <path d="M110 232 Q190 218 292 228" stroke="#475569" stroke-width="3" stroke-dasharray="6 6"/>
+    
+  </g>
+</svg>

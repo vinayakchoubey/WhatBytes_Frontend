@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="running-shorts view 3">
+  <rect width="400" height="360" rx="16" fill="#f3f6fc"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="translate(-16, -12) scale(1.08)">
+    
+      <path d="M114 96 H286 L304 252 H214 L200 186 L186 252 H96 Z" fill="#1e293b"/>
+      <rect x="114" y="96" width="172" height="24" rx="6" fill="#082243"/>
+      <line x1="120" y1="234" x2="180" y2="234" stroke="#60a5fa" stroke-width="4"/>
+      <line x1="220" y1="234" x2="280" y2="234" stroke="#60a5fa" stroke-width="4"/>
+    
+  </g>
+</svg>

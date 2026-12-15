@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" role="img" aria-label="merino-beanie view 1">
+  <rect width="400" height="360" rx="16" fill="#ffffff"/>
+  <ellipse cx="200" cy="306" rx="115" ry="16" fill="#082243" fill-opacity="0.08"/>
+  <g transform="">
+    
+      <path d="M108 214 C108 112 292 112 292 214 Z" fill="#1d4ed8"/>
+      <rect x="102" y="202" width="196" height="58" rx="18" fill="#1e3a8a"/>
+      <path d="M150 130 V202 M200 120 V202 M250 130 V202" stroke="#60a5fa" stroke-width="3" stroke-opacity="0.45"/>
+      <rect x="236" y="216" width="36" height="24" rx="4" fill="#f8fafc"/>
+    
+  </g>
+</svg>
