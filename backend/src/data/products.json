@@ -1,0 +1,441 @@
+[
+  {
+    "id": "running-shoes",
+    "title": "Running Shoes",
+    "price": 99,
+    "description": "Lightweight knit running shoes engineered with responsive foam cushioning and a high-traction rubber outsole for daily road training.",
+    "category": "Clothing",
+    "brand": "StridePro",
+    "rating": 4.7,
+    "reviewsCount": 142,
+    "images": [
+      "/images/products/running-shoes-1.svg",
+      "/images/products/running-shoes-2.svg",
+      "/images/products/running-shoes-3.svg"
+    ],
+    "stock": 18,
+    "reviews": [
+      {
+        "id": "rev-1",
+        "author": "Aarav M.",
+        "rating": 5,
+        "date": "2026-10-12",
+        "comment": "Super light on 10k runs and zero heel slip right out of the box."
+      },
+      {
+        "id": "rev-2",
+        "author": "Elena R.",
+        "rating": 4,
+        "date": "2026-09-28",
+        "comment": "Breathable upper and crisp monochrome styling that works casually too."
+      }
+    ]
+  },
+  {
+    "id": "wireless-headphones",
+    "title": "Wireless Headphones",
+    "price": 179,
+    "description": "Over-ear active noise cancelling headphones with 40-hour battery life, multipoint Bluetooth 5.3, and plush memory-foam ear cushions.",
+    "category": "Electronics",
+    "brand": "SonicWave",
+    "rating": 4.8,
+    "reviewsCount": 218,
+    "images": [
+      "/images/products/wireless-headphones-1.svg",
+      "/images/products/wireless-headphones-2.svg",
+      "/images/products/wireless-headphones-3.svg"
+    ],
+    "stock": 14,
+    "reviews": [
+      {
+        "id": "rev-3",
+        "author": "Marcus T.",
+        "rating": 5,
+        "date": "2026-11-04",
+        "comment": "ANC blocks out office chatter completely and the call mic is crystal clear."
+      }
+    ]
+  },
+  {
+    "id": "backpack",
+    "title": "Backpack",
+    "price": 129,
+    "description": "Weather-resistant commuter backpack featuring a padded 16-inch laptop sleeve, quick-access front organizer, and ergonomic luggage pass-through.",
+    "category": "Home",
+    "brand": "UrbanCraft",
+    "rating": 4.6,
+    "reviewsCount": 96,
+    "images": [
+      "/images/products/backpack-1.svg",
+      "/images/products/backpack-2.svg",
+      "/images/products/backpack-3.svg"
+    ],
+    "stock": 22,
+    "reviews": [
+      {
+        "id": "rev-4",
+        "author": "Priya S.",
+        "rating": 5,
+        "date": "2026-10-19",
+        "comment": "Holds its boxy minimalist shape even when lightly packed."
+      }
+    ]
+  },
+  {
+    "id": "smartwatch",
+    "title": "Smartwatch",
+    "price": 249,
+    "description": "AMOLED fitness and productivity smartwatch with dual-band GPS, continuous heart-rate tracking, and 7-day battery endurance.",
+    "category": "Electronics",
+    "brand": "ApexTech",
+    "rating": 4.7,
+    "reviewsCount": 184,
+    "images": [
+      "/images/products/smartwatch-1.svg",
+      "/images/products/smartwatch-2.svg",
+      "/images/products/smartwatch-3.svg"
+    ],
+    "stock": 11,
+    "reviews": [
+      {
+        "id": "rev-5",
+        "author": "Liam K.",
+        "rating": 5,
+        "date": "2026-11-11",
+        "comment": "Bright display in direct sunlight and accurate sleep tracking."
+      }
+    ]
+  },
+  {
+    "id": "sunglasses",
+    "title": "Sunglasses",
+    "price": 149,
+    "description": "Polarized UV400 acetate sunglasses crafted with spring hinges and scratch-resistant oleophobic lenses for all-day clarity.",
+    "category": "Clothing",
+    "brand": "RayCraft",
+    "rating": 4.5,
+    "reviewsCount": 73,
+    "images": [
+      "/images/products/sunglasses-1.svg",
+      "/images/products/sunglasses-2.svg",
+      "/images/products/sunglasses-3.svg"
+    ],
+    "stock": 25,
+    "reviews": [
+      {
+        "id": "rev-6",
+        "author": "Nora V.",
+        "rating": 5,
+        "date": "2026-08-30",
+        "comment": "Matte black frame feels solid and never pinches behind the ears."
+      }
+    ]
+  },
+  {
+    "id": "digital-camera",
+    "title": "Digital Camera",
+    "price": 499,
+    "description": "Compact 24MP APS-C mirrorless camera with fast phase-detect autofocus, 4K30 video capture, and flip-up vlogging LCD screen.",
+    "category": "Electronics",
+    "brand": "LumixPro",
+    "rating": 4.9,
+    "reviewsCount": 131,
+    "images": [
+      "/images/products/digital-camera-1.svg",
+      "/images/products/digital-camera-2.svg",
+      "/images/products/digital-camera-3.svg"
+    ],
+    "stock": 7,
+    "reviews": [
+      {
+        "id": "rev-7",
+        "author": "Daniel C.",
+        "rating": 5,
+        "date": "2026-11-18",
+        "comment": "Sharp kit optics and pocketable enough for travel photography."
+      }
+    ]
+  },
+  {
+    "id": "t-shirt",
+    "title": "T-shirt",
+    "price": 29,
+    "description": "Heavyweight 240gsm combed organic cotton crewneck t-shirt pre-shrunk for a tailored drape and lasting collar structure.",
+    "category": "Clothing",
+    "brand": "AeroWear",
+    "rating": 4.6,
+    "reviewsCount": 310,
+    "images": [
+      "/images/products/t-shirt-1.svg",
+      "/images/products/t-shirt-2.svg",
+      "/images/products/t-shirt-3.svg"
+    ],
+    "stock": 45,
+    "reviews": [
+      {
+        "id": "rev-8",
+        "author": "Samira P.",
+        "rating": 5,
+        "date": "2026-10-05",
+        "comment": "The dusty slate blue shade is gorgeous and holds up after washes."
+      }
+    ]
+  },
+  {
+    "id": "smartphone",
+    "title": "Smartphone",
+    "price": 699,
+    "description": "Edge-to-edge 6.5-inch 120Hz OLED flagship smartphone powered by a next-gen neural processor, triple 50MP OIS camera array, and 256GB storage.",
+    "category": "Electronics",
+    "brand": "ApexTech",
+    "rating": 4.8,
+    "reviewsCount": 405,
+    "images": [
+      "/images/products/smartphone-1.svg",
+      "/images/products/smartphone-2.svg",
+      "/images/products/smartphone-3.svg"
+    ],
+    "stock": 12,
+    "reviews": [
+      {
+        "id": "rev-9",
+        "author": "Rohan D.",
+        "rating": 5,
+        "date": "2026-11-22",
+        "comment": "120Hz screen is buttery smooth and low-light photos are phenomenal."
+      },
+      {
+        "id": "rev-10",
+        "author": "Claire H.",
+        "rating": 4,
+        "date": "2026-11-01",
+        "comment": "Easily lasts a full heavy workday on a single charge."
+      }
+    ]
+  },
+  {
+    "id": "mechanical-keyboard",
+    "title": "Mechanical Keyboard",
+    "price": 159,
+    "description": "75% gasket-mounted wireless mechanical keyboard with hot-swappable tactile switches, PBT keycaps, and machined aluminum rotary knob.",
+    "category": "Electronics",
+    "brand": "ApexTech",
+    "rating": 4.8,
+    "reviewsCount": 164,
+    "images": [
+      "/images/products/mechanical-keyboard-1.svg",
+      "/images/products/mechanical-keyboard-2.svg",
+      "/images/products/mechanical-keyboard-3.svg"
+    ],
+    "stock": 15
+  },
+  {
+    "id": "smart-desk-lamp",
+    "title": "Smart Desk Lamp",
+    "price": 89,
+    "description": "Minimalist anodized aluminum LED desk lamp with stepless color temperature control, ambient auto-dimming, and USB-C charging base.",
+    "category": "Home",
+    "brand": "NordicLiving",
+    "rating": 4.5,
+    "reviewsCount": 88,
+    "images": [
+      "/images/products/smart-desk-lamp-1.svg",
+      "/images/products/smart-desk-lamp-2.svg",
+      "/images/products/smart-desk-lamp-3.svg"
+    ],
+    "stock": 20
+  },
+  {
+    "id": "cotton-hoodie",
+    "title": "Cotton Hoodie",
+    "price": 79,
+    "description": "420gsm French terry pullover hoodie featuring double-lined hood, ribbed side gussets, and concealed kangaroo pocket.",
+    "category": "Clothing",
+    "brand": "AeroWear",
+    "rating": 4.7,
+    "reviewsCount": 190,
+    "images": [
+      "/images/products/cotton-hoodie-1.svg",
+      "/images/products/cotton-hoodie-2.svg",
+      "/images/products/cotton-hoodie-3.svg"
+    ],
+    "stock": 28
+  },
+  {
+    "id": "bluetooth-speaker",
+    "title": "Bluetooth Speaker",
+    "price": 119,
+    "description": "IP67 waterproof portable speaker delivering 360-degree spatial acoustics, deep passive bass radiators, and 18-hour playtime.",
+    "category": "Electronics",
+    "brand": "SonicWave",
+    "rating": 4.6,
+    "reviewsCount": 152,
+    "images": [
+      "/images/products/bluetooth-speaker-1.svg",
+      "/images/products/bluetooth-speaker-2.svg",
+      "/images/products/bluetooth-speaker-3.svg"
+    ],
+    "stock": 19
+  },
+  {
+    "id": "ceramic-mug-set",
+    "title": "Ceramic Mug Set",
+    "price": 44,
+    "description": "Set of four matte stoneware espresso and pour-over mugs kiln-fired for heat retention and dishwasher-safe everyday durability.",
+    "category": "Home",
+    "brand": "NordicLiving",
+    "rating": 4.8,
+    "reviewsCount": 117,
+    "images": [
+      "/images/products/ceramic-mug-set-1.svg",
+      "/images/products/ceramic-mug-set-2.svg",
+      "/images/products/ceramic-mug-set-3.svg"
+    ],
+    "stock": 30
+  },
+  {
+    "id": "denim-jacket",
+    "title": "Denim Jacket",
+    "price": 139,
+    "description": "13oz selvedge-inspired rinsed cotton denim trucker jacket with brushed antique brass hardware and interior stash pockets.",
+    "category": "Clothing",
+    "brand": "UrbanCraft",
+    "rating": 4.6,
+    "reviewsCount": 84,
+    "images": [
+      "/images/products/denim-jacket-1.svg",
+      "/images/products/denim-jacket-2.svg",
+      "/images/products/denim-jacket-3.svg"
+    ],
+    "stock": 13
+  },
+  {
+    "id": "air-purifier",
+    "title": "Air Purifier",
+    "price": 219,
+    "description": "Whisper-quiet True HEPA H13 room air purifier with PM2.5 laser sensor, real-time AQI ring, and 360-degree intake grille.",
+    "category": "Home",
+    "brand": "NordicLiving",
+    "rating": 4.7,
+    "reviewsCount": 146,
+    "images": [
+      "/images/products/air-purifier-1.svg",
+      "/images/products/air-purifier-2.svg",
+      "/images/products/air-purifier-3.svg"
+    ],
+    "stock": 9
+  },
+  {
+    "id": "portable-ssd",
+    "title": "Portable SSD 1TB",
+    "price": 135,
+    "description": "Pocket-sized NVMe USB 3.2 Gen 2x2 external SSD achieving 2,000MB/s read speeds inside a shock-resistant anodized aluminum shell.",
+    "category": "Electronics",
+    "brand": "ApexTech",
+    "rating": 4.9,
+    "reviewsCount": 227,
+    "images": [
+      "/images/products/portable-ssd-1.svg",
+      "/images/products/portable-ssd-2.svg",
+      "/images/products/portable-ssd-3.svg"
+    ],
+    "stock": 24
+  },
+  {
+    "id": "linen-throw-blanket",
+    "title": "Linen Throw Blanket",
+    "price": 68,
+    "description": "Stonewashed Belgian flax linen throw woven in a breathable waffle texture for year-round sofa and bedroom layering.",
+    "category": "Home",
+    "brand": "NordicLiving",
+    "rating": 4.5,
+    "reviewsCount": 62,
+    "images": [
+      "/images/products/linen-throw-blanket-1.svg",
+      "/images/products/linen-throw-blanket-2.svg",
+      "/images/products/linen-throw-blanket-3.svg"
+    ],
+    "stock": 17
+  },
+  {
+    "id": "wireless-charger",
+    "title": "Wireless Charging Pad",
+    "price": 49,
+    "description": "15W Qi2 magnetic dual-coil charging pad wrapped in woven ballistic nylon with foreign-object detection and braided cable.",
+    "category": "Electronics",
+    "brand": "SonicWave",
+    "rating": 4.4,
+    "reviewsCount": 108,
+    "images": [
+      "/images/products/wireless-charger-1.svg",
+      "/images/products/wireless-charger-2.svg",
+      "/images/products/wireless-charger-3.svg"
+    ],
+    "stock": 35
+  },
+  {
+    "id": "running-shorts",
+    "title": "Running Shorts",
+    "price": 54,
+    "description": "5-inch four-way stretch athletic shorts with moisture-wicking brief liner, laser-cut ventilation, and zip phone pocket.",
+    "category": "Clothing",
+    "brand": "StridePro",
+    "rating": 4.6,
+    "reviewsCount": 91,
+    "images": [
+      "/images/products/running-shorts-1.svg",
+      "/images/products/running-shorts-2.svg",
+      "/images/products/running-shorts-3.svg"
+    ],
+    "stock": 27
+  },
+  {
+    "id": "espresso-kettle",
+    "title": "Gooseneck Kettle",
+    "price": 109,
+    "description": "Precision temperature-controlled matte steel gooseneck electric kettle with built-in brew stopwatch and keep-warm mode.",
+    "category": "Home",
+    "brand": "NordicLiving",
+    "rating": 4.8,
+    "reviewsCount": 134,
+    "images": [
+      "/images/products/espresso-kettle-1.svg",
+      "/images/products/espresso-kettle-2.svg",
+      "/images/products/espresso-kettle-3.svg"
+    ],
+    "stock": 16
+  },
+  {
+    "id": "studio-earbuds",
+    "title": "Studio Earbuds Pro",
+    "price": 165,
+    "description": "True wireless lossless earbuds featuring adaptive transparency, custom 11mm planar drivers, and pocketable wireless case.",
+    "category": "Electronics",
+    "brand": "SonicWave",
+    "rating": 4.7,
+    "reviewsCount": 176,
+    "images": [
+      "/images/products/studio-earbuds-1.svg",
+      "/images/products/studio-earbuds-2.svg",
+      "/images/products/studio-earbuds-3.svg"
+    ],
+    "stock": 21
+  },
+  {
+    "id": "merino-beanie",
+    "title": "Merino Wool Beanie",
+    "price": 39,
+    "description": "Fine-gauge 100% Australian merino wool ribbed beanie offering itch-free warmth and breathable temperature regulation.",
+    "category": "Clothing",
+    "brand": "AeroWear",
+    "rating": 4.7,
+    "reviewsCount": 67,
+    "images": [
+      "/images/products/merino-beanie-1.svg",
+      "/images/products/merino-beanie-2.svg",
+      "/images/products/merino-beanie-3.svg"
+    ],
+    "stock": 33
+  }
+]
+
