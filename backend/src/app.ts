@@ -1,5 +1,7 @@
 import cors from 'cors';
 import express, { Request, Response } from 'express';
+import { categoriesRouter } from './routes/categories';
+import { productsRouter } from './routes/products';
 
 export function createApp() {
   const app = express();
@@ -18,6 +20,12 @@ export function createApp() {
     res.json({ status: 'ok', timestamp: new Date().toISOString() });
   });
 
+  app.use('/api/products', productsRouter);
+  app.use('/api/categories', categoriesRouter);
+
+  app.use((_req: Request, res: Response) => {
+    res.status(404).json({ error: 'Endpoint not found' });
+  });
+
   return app;
 }
-
