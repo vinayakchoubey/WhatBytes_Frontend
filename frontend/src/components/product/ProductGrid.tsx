@@ -10,10 +10,7 @@ interface ProductGridProps {
 
 export function ProductGrid({ products }: ProductGridProps) {
   return (
-    <motion.div
-      layout
-      className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"
-    >
+    <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
       <AnimatePresence mode="popLayout">
         {products.map((product, index) => (
           <ProductCard key={product.id} product={product} index={index} />

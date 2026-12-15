@@ -55,17 +55,9 @@ export function ProductImageCarousel({ images, title }: ProductImageCarouselProp
           <motion.div
             key={safeImages[activeIndex]}
             custom={direction}
-            initial={
-              prefersReducedMotion
-                ? { opacity: 0 }
-                : { opacity: 0, x: direction * 36 }
-            }
+            initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, x: direction * 36 }}
             animate={{ opacity: 1, x: 0 }}
-            exit={
-              prefersReducedMotion
-                ? { opacity: 0 }
-                : { opacity: 0, x: -direction * 36 }
-            }
+            exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, x: -direction * 36 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
             className="relative h-full w-full"
           >
@@ -122,7 +114,11 @@ export function ProductImageCarousel({ images, title }: ProductImageCarouselProp
       </div>
 
       {safeImages.length > 1 && (
-        <div className="grid grid-cols-3 gap-3" role="tablist" aria-label="Product image thumbnails">
+        <div
+          className="grid grid-cols-3 gap-3"
+          role="tablist"
+          aria-label="Product image thumbnails"
+        >
           {safeImages.map((img, index) => {
             const active = index === activeIndex;
             return (

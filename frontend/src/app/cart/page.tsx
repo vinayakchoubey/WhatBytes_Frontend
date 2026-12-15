@@ -52,9 +52,7 @@ export default function CartPage() {
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             Back to Storefront
           </Link>
-          <h1 className="text-[26px] font-bold tracking-tight text-ink-heading">
-            Shopping Cart
-          </h1>
+          <h1 className="text-[26px] font-bold tracking-tight text-ink-heading">Shopping Cart</h1>
         </div>
 
         {items.length > 0 && (
@@ -81,7 +79,8 @@ export default function CartPage() {
           </div>
           <h2 className="text-xl font-bold text-ink-heading">Your cart is empty</h2>
           <p className="mt-2 max-w-md mx-auto text-sm text-ink-muted">
-            Looks like you haven&apos;t added any items yet. Explore our latest electronics, clothing, and home essentials.
+            Looks like you haven&apos;t added any items yet. Explore our latest electronics,
+            clothing, and home essentials.
           </p>
           <div className="mt-6">
             <Magnetic strength={0.22} radius={75}>
@@ -109,11 +108,7 @@ export default function CartPage() {
             </AnimatePresence>
           </div>
 
-          <OrderSummary
-            subtotal={subtotal}
-            itemCount={totalItems}
-            onCheckoutComplete={clearCart}
-          />
+          <OrderSummary subtotal={subtotal} itemCount={totalItems} onCheckoutComplete={clearCart} />
         </div>
       )}
     </main>

@@ -53,8 +53,7 @@ export function FilterSidebar({
           <legend className="text-sm font-semibold text-white/95 mb-2.5">Category</legend>
           <div className="space-y-2">
             {categoryOptions.map((category) => {
-              const selected =
-                filters.category.toLowerCase() === category.toLowerCase();
+              const selected = filters.category.toLowerCase() === category.toLowerCase();
               return (
                 <label
                   key={category}

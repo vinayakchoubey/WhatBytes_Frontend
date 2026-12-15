@@ -18,7 +18,8 @@ export default function ProductNotFound() {
         </div>
         <h1 className="text-2xl font-bold text-ink-heading">Product Not Found</h1>
         <p className="mt-2 text-sm text-ink-muted">
-          The item you&apos;re looking for doesn&apos;t exist or may have been removed from our catalog.
+          The item you&apos;re looking for doesn&apos;t exist or may have been removed from our
+          catalog.
         </p>
         <div className="mt-6">
           <Magnetic strength={0.2} radius={70}>

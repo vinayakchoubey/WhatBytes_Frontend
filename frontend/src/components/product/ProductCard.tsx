@@ -128,9 +128,7 @@ export const ProductCard = memo(function ProductCard({ product, index }: Product
         </Link>
 
         <div className="mt-1 flex items-center justify-between gap-2">
-          <span className="text-base font-bold text-ink-heading">
-            {formatPrice(product.price)}
-          </span>
+          <span className="text-base font-bold text-ink-heading">{formatPrice(product.price)}</span>
           <span className="text-[11px] font-medium text-ink-muted">{product.brand}</span>
         </div>
 

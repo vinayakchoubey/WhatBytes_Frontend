@@ -15,11 +15,7 @@ interface OrderSummaryProps {
 
 const TAX_RATE = 0.08;
 
-export function OrderSummary({
-  subtotal,
-  itemCount,
-  onCheckoutComplete,
-}: OrderSummaryProps) {
+export function OrderSummary({ subtotal, itemCount, onCheckoutComplete }: OrderSummaryProps) {
   const showToast = useToastStore((state) => state.showToast);
 
   const shipping = subtotal >= 75 || subtotal === 0 ? 0 : 9;
@@ -43,10 +39,10 @@ export function OrderSummary({
 
       <dl className="space-y-3 text-sm">
         <div className="flex items-center justify-between text-ink-muted">
-          <dt>Subtotal ({itemCount} {itemCount === 1 ? 'item' : 'items'})</dt>
-          <dd className="font-semibold text-ink-heading tabular-nums">
-            {formatPrice(subtotal)}
-          </dd>
+          <dt>
+            Subtotal ({itemCount} {itemCount === 1 ? 'item' : 'items'})
+          </dt>
+          <dd className="font-semibold text-ink-heading tabular-nums">{formatPrice(subtotal)}</dd>
         </div>
 
         <div className="flex items-center justify-between text-ink-muted">
@@ -63,9 +59,7 @@ export function OrderSummary({
 
         <div className="pt-3 border-t border-border-subtle flex items-center justify-between">
           <dt className="text-base font-bold text-ink-heading">Total</dt>
-          <dd className="text-xl font-bold text-ink-heading tabular-nums">
-            {formatPrice(total)}
-          </dd>
+          <dd className="text-xl font-bold text-ink-heading tabular-nums">{formatPrice(total)}</dd>
         </div>
       </dl>
 

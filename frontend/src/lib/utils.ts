@@ -12,4 +12,3 @@ export function formatPrice(amount: number): string {
     maximumFractionDigits: amount % 1 === 0 ? 0 : 2,
   }).format(amount);
 }
-

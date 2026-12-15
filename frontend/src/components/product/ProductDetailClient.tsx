@@ -66,9 +66,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
             {product.title}
           </h1>
 
-          <p className="mt-2 text-2xl font-bold text-ink-heading">
-            {formatPrice(product.price)}
-          </p>
+          <p className="mt-2 text-2xl font-bold text-ink-heading">{formatPrice(product.price)}</p>
 
           <RatingStars
             rating={product.rating}
@@ -179,12 +177,16 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
       </div>
 
       {/* Reviews Section */}
-      <section aria-label="Customer reviews" className="mt-8 rounded-2xl border border-border-subtle bg-surface-card p-6 sm:p-8 shadow-soft">
+      <section
+        aria-label="Customer reviews"
+        className="mt-8 rounded-2xl border border-border-subtle bg-surface-card p-6 sm:p-8 shadow-soft"
+      >
         <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
           <div>
             <h2 className="text-lg font-bold text-ink-heading">Customer Reviews</h2>
             <p className="text-sm text-ink-muted">
-              {product.rating.toFixed(1)} average rating across {product.reviewsCount} verified reviews
+              {product.rating.toFixed(1)} average rating across {product.reviewsCount} verified
+              reviews
             </p>
           </div>
           <RatingStars rating={product.rating} size="md" />
@@ -198,9 +200,7 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
                 className="rounded-xl border border-border-subtle bg-surface-page p-4"
               >
                 <div className="flex items-center justify-between gap-2 mb-2">
-                  <span className="text-sm font-semibold text-ink-heading">
-                    {review.author}
-                  </span>
+                  <span className="text-sm font-semibold text-ink-heading">{review.author}</span>
                   <span className="text-xs text-ink-muted">{review.date}</span>
                 </div>
                 <RatingStars rating={review.rating} className="mb-2" />

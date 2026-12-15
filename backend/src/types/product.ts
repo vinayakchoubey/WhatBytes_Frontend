@@ -32,4 +32,3 @@ export interface CategorySummary {
   name: string;
   count: number;
 }
-

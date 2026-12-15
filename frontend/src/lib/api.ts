@@ -71,4 +71,3 @@ export async function fetchCategories(): Promise<CategorySummary[]> {
   const data = (await response.json()) as { categories: CategorySummary[] };
   return data.categories;
 }
-

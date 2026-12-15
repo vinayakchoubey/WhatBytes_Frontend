@@ -106,9 +106,7 @@ export function Header() {
     <header
       className={cn(
         'sticky top-0 z-40 w-full transition-all duration-200',
-        scrolled
-          ? 'bg-brand-primary/95 backdrop-blur-md shadow-medium'
-          : 'bg-brand-primary',
+        scrolled ? 'bg-brand-primary/95 backdrop-blur-md shadow-medium' : 'bg-brand-primary',
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">

@@ -9,4 +9,3 @@ const app = createApp();
 app.listen(PORT, () => {
   console.log(`WhatBytes API running on http://localhost:${PORT}`);
 });
-

@@ -26,14 +26,8 @@ const DEFAULT_BRANDS = [
 ];
 
 export function ProductListingClient() {
-  const {
-    filters,
-    setCategory,
-    setBrand,
-    setPriceRange,
-    clearFilters,
-    hasActiveFilters,
-  } = useProductFilters();
+  const { filters, setCategory, setBrand, setPriceRange, clearFilters, hasActiveFilters } =
+    useProductFilters();
 
   const [draftPrice, setDraftPrice] = useState<[number, number]>([
     filters.minPrice,
@@ -137,10 +131,7 @@ export function ProductListingClient() {
         <div className="hidden lg:block w-64 shrink-0">{sidebarContent}</div>
 
         {/* Mobile Drawer */}
-        <MobileFilterDrawer
-          open={mobileFiltersOpen}
-          onClose={() => setMobileFiltersOpen(false)}
-        >
+        <MobileFilterDrawer open={mobileFiltersOpen} onClose={() => setMobileFiltersOpen(false)}>
           {sidebarContent}
         </MobileFilterDrawer>
 
@@ -224,13 +215,8 @@ export function ProductListingClient() {
               role="alert"
               className="rounded-2xl border border-red-200 bg-white p-8 text-center shadow-soft"
             >
-              <AlertCircle
-                className="mx-auto h-10 w-10 text-red-500 mb-3"
-                aria-hidden="true"
-              />
-              <h2 className="text-lg font-bold text-ink-heading">
-                Couldn&apos;t load products
-              </h2>
+              <AlertCircle className="mx-auto h-10 w-10 text-red-500 mb-3" aria-hidden="true" />
+              <h2 className="text-lg font-bold text-ink-heading">Couldn&apos;t load products</h2>
               <p className="mt-1.5 text-sm text-ink-muted">{error}</p>
               <motion.button
                 type="button"

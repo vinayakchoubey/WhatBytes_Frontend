@@ -39,7 +39,8 @@ export function getFilteredProducts(filters: ProductFiltersQuery): {
     }
 
     if (searchTerm) {
-      const searchable = `${product.title} ${product.description} ${product.category} ${product.brand}`.toLowerCase();
+      const searchable =
+        `${product.title} ${product.description} ${product.category} ${product.brand}`.toLowerCase();
       if (!searchable.includes(searchTerm)) {
         return false;
       }
