@@ -1,7 +1,7 @@
 'use client';
 
 import { AnimatePresence, motion } from 'framer-motion';
-import { Search, ShoppingCart, User, X } from 'lucide-react';
+import { Search, ShoppingCart, X } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { Suspense, useEffect, useState } from 'react';
@@ -110,22 +110,13 @@ export function Header() {
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-        <div className="flex items-center gap-6 shrink-0">
+        <div className="shrink-0">
           <Link
             href="/"
             className="text-2xl font-bold tracking-tight text-white hover:opacity-95 transition-opacity rounded-md focus-visible:ring-white focus-visible:ring-offset-brand-primary"
           >
             Logo
           </Link>
-          <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-5">
-            <Link
-              href="/"
-              className="group relative py-1 text-sm font-medium text-white/90 hover:text-white transition-colors rounded focus-visible:ring-white focus-visible:ring-offset-brand-primary"
-            >
-              Products
-              <span className="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded-full bg-white transition-transform duration-200 group-hover:scale-x-100" />
-            </Link>
-          </nav>
         </div>
 
         <Suspense
@@ -136,7 +127,7 @@ export function Header() {
           <HeaderSearchBar />
         </Suspense>
 
-        <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <div className="shrink-0">
           <Magnetic strength={0.25} radius={65}>
             <Link href="/cart" aria-label={`Shopping cart with ${totalItems} items`}>
               <motion.span
@@ -162,15 +153,6 @@ export function Header() {
               </motion.span>
             </Link>
           </Magnetic>
-
-          <motion.button
-            type="button"
-            whileTap={{ scale: 0.94 }}
-            aria-label="Account profile"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/35 bg-white/15 text-white hover:bg-white/25 transition-colors focus-visible:ring-white focus-visible:ring-offset-brand-primary"
-          >
-            <User className="h-4 w-4" aria-hidden="true" />
-          </motion.button>
         </div>
       </div>
     </header>
