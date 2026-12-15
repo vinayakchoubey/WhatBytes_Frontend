@@ -1,5 +1,9 @@
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
+import { Footer } from '@/components/layout/Footer';
+import { Header } from '@/components/layout/Header';
+import { MotionProvider } from '@/components/ui/MotionProvider';
+import { ToastContainer } from '@/components/ui/ToastProvider';
 import './globals.css';
 
 const inter = Inter({
@@ -25,7 +29,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="min-h-screen flex flex-col font-sans bg-surface-page text-ink-body">
-        {children}
+        <MotionProvider>
+          <Header />
+          <div className="flex-1 flex flex-col">{children}</div>
+          <Footer />
+          <ToastContainer />
+        </MotionProvider>
       </body>
     </html>
   );
