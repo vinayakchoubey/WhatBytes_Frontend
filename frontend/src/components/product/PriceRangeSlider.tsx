@@ -146,9 +146,9 @@ export function PriceRangeSlider({
           }}
           whileHover={prefersReducedMotion ? undefined : { scale: 1.15 }}
           transition={{ type: 'spring', stiffness: 450, damping: 24 }}
-          style={{ left: `${minPercent}%` }}
+          style={{ left: `${minPercent}%`, x: '-50%', y: '-50%' }}
           className={cn(
-            'absolute top-1/2 -translate-x-1/2 -translate-y-1/2 h-4 w-4 rounded-full shadow-medium cursor-grab active:cursor-grabbing',
+            'absolute top-1/2 h-4 w-4 rounded-full shadow-medium cursor-grab active:cursor-grabbing',
             variant === 'onBlue'
               ? 'bg-white ring-2 ring-brand-primary'
               : 'bg-white border-2 border-brand-cta',
@@ -172,9 +172,9 @@ export function PriceRangeSlider({
           }}
           whileHover={prefersReducedMotion ? undefined : { scale: 1.15 }}
           transition={{ type: 'spring', stiffness: 450, damping: 24 }}
-          style={{ left: `${maxPercent}%` }}
+          style={{ left: `${maxPercent}%`, x: '-50%', y: '-50%' }}
           className={cn(
-            'absolute top-1/2 -translate-x-1/2 -translate-y-1/2 h-4 w-4 rounded-full shadow-medium cursor-grab active:cursor-grabbing',
+            'absolute top-1/2 h-4 w-4 rounded-full shadow-medium cursor-grab active:cursor-grabbing',
             variant === 'onBlue'
               ? 'bg-white ring-2 ring-brand-primary'
               : 'bg-white border-2 border-brand-cta',
@@ -188,8 +188,8 @@ export function PriceRangeSlider({
           variant === 'onBlue' ? 'text-white/95' : 'text-ink-muted',
         )}
       >
-        <span>${minValue}</span>
-        <span>${maxValue}</span>
+        <span>{minValue}</span>
+        <span>{maxValue}</span>
       </div>
     </div>
   );
