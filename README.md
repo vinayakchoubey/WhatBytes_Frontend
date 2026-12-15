@@ -2,10 +2,10 @@
 
 A full-stack e-commerce storefront built for the WhatBytes frontend engineering assignment, featuring a Next.js App Router frontend with Tailwind CSS, Framer Motion micro-interactions, Zustand persistent cart state, and a TypeScript Express REST API.
 
-## Live Deployment
+## Live Deployment URL
 
-- **Frontend (Vercel):** https://whatbytes-frontend-snowy.vercel.app
-- **Backend API (Vercel):** https://whatbytes-backend.vercel.app
+- **Live Storefront (Frontend):** https://whatbytes-frontend-snowy.vercel.app/
+- **Backend API (Vercel):** https://whatbytes-backend.vercel.app/
 
 ## Tech Stack
 
