@@ -107,6 +107,9 @@ Deploy `backend/` and `frontend/` as two separate Vercel projects from this mono
 
 ## Screenshots
 
-- **Product Listing (`/`):** ![Product Listing](./docs/screenshots/home.png) *(add captured screenshot)*
-- **Product Detail (`/product/[id]`):** ![Product Detail](./docs/screenshots/detail.png) *(add captured screenshot)*
-- **Shopping Cart (`/cart`):** ![Shopping Cart](./docs/screenshots/cart.png) *(add captured screenshot)*
+- **Product Listing (`/`):**
+  ![Product Listing](./docs/screenshots/home.png)
+- **Product Detail (`/product/[id]`):**
+  ![Product Detail](./docs/screenshots/detail.png)
+- **Shopping Cart (`/cart`):**
+  ![Shopping Cart](./docs/screenshots/cart.png)
