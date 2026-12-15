@@ -65,6 +65,7 @@ export function ProductImageCarousel({ images, title }: ProductImageCarouselProp
               src={safeImages[activeIndex]}
               alt={`${title} — image ${activeIndex + 1}`}
               fill
+              unoptimized={safeImages[activeIndex].endsWith('.svg')}
               sizes="(max-width: 1024px) 100vw, 50vw"
               priority
               style={{
@@ -141,6 +142,7 @@ export function ProductImageCarousel({ images, title }: ProductImageCarouselProp
                   src={img}
                   alt={`${title} thumbnail ${index + 1}`}
                   fill
+                  unoptimized={img.endsWith('.svg')}
                   sizes="120px"
                   className="object-contain p-2"
                 />

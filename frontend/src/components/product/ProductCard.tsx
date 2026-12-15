@@ -112,6 +112,7 @@ export const ProductCard = memo(function ProductCard({ product, index }: Product
           src={coverImage}
           alt={product.title}
           fill
+          unoptimized={coverImage.endsWith('.svg')}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-contain p-2 transition-transform duration-300 ease-out group-hover:scale-105"
           priority={index < 3}

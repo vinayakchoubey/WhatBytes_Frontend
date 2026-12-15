@@ -34,6 +34,7 @@ export function CartItemRow({ item, onUpdateQuantity, onRemove }: CartItemRowPro
           src={coverImage}
           alt={product.title}
           fill
+          unoptimized={coverImage.endsWith('.svg')}
           sizes="96px"
           className="object-contain p-2"
         />
