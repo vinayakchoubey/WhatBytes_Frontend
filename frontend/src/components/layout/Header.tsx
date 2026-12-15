@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Search, ShoppingCart, X } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import { Magnetic } from '@/components/ui/Magnetic';
 import { useDebounce } from '@/hooks/useDebounce';
 import { useHydrated } from '@/hooks/useHydrated';
@@ -19,16 +19,21 @@ function HeaderSearchBar() {
 
   const [query, setQuery] = useState(urlSearch);
   const debouncedQuery = useDebounce(query, 300);
+  const isUserEditingRef = useRef(false);
 
   // Sync local input when URL search changes externally (e.g., Clear filters)
   useEffect(() => {
+    isUserEditingRef.current = false;
     setQuery(urlSearch);
   }, [urlSearch]);
 
-  // Apply debounced search to URL only after debounce settles to the current input
+  // Apply debounced search to URL only for user-initiated edits
   useEffect(() => {
     if (pathname !== '/') return;
+    if (!isUserEditingRef.current) return;
     if (debouncedQuery !== query) return;
+
+    isUserEditingRef.current = false;
     if (debouncedQuery.trim() === urlSearch.trim()) return;
 
     const params = new URLSearchParams(searchParams.toString());
@@ -43,6 +48,7 @@ function HeaderSearchBar() {
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    isUserEditingRef.current = false;
     const params = new URLSearchParams(pathname === '/' ? searchParams.toString() : '');
     if (query.trim()) {
       params.set('search', query.trim());
@@ -68,7 +74,10 @@ function HeaderSearchBar() {
         <input
           type="search"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => {
+            isUserEditingRef.current = true;
+            setQuery(event.target.value);
+          }}
           placeholder="Search for products..."
           aria-label="Search for products"
           className="w-full bg-transparent py-2 pl-9 pr-8 text-sm text-white placeholder:text-white/80 focus:outline-none focus-visible:ring-0 [&::-webkit-search-cancel-button]:hidden"
@@ -76,7 +85,10 @@ function HeaderSearchBar() {
         {query && (
           <button
             type="button"
-            onClick={() => setQuery('')}
+            onClick={() => {
+              isUserEditingRef.current = true;
+              setQuery('');
+            }}
             aria-label="Clear search"
             className="absolute right-2 rounded p-0.5 text-white/75 hover:bg-white/15 hover:text-white transition-colors"
           >

@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { AlertCircle, RefreshCw, SlidersHorizontal, X } from 'lucide-react';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
 import { EmptyState } from '@/components/product/EmptyState';
 import { FilterSidebar } from '@/components/product/FilterSidebar';
@@ -24,6 +24,7 @@ export function ProductListingClient() {
     filters.maxPrice,
   ]);
   const debouncedPrice = useDebounce(draftPrice, 150);
+  const isEditingPriceRef = useRef(false);
 
   const [products, setProducts] = useState<Product[]>([]);
   const [categories, setCategories] = useState<string[]>(DEFAULT_CATEGORIES);
@@ -34,14 +35,17 @@ export function ProductListingClient() {
 
   // Sync draft price when URL changes externally (e.g. Clear filters or shared link)
   useEffect(() => {
+    isEditingPriceRef.current = false;
     setDraftPrice([filters.minPrice, filters.maxPrice]);
   }, [filters.minPrice, filters.maxPrice]);
 
-  // Push debounced slider changes to URL only after debounce settles to current draftPrice
+  // Push debounced slider changes to URL only for user-initiated edits
   useEffect(() => {
+    if (!isEditingPriceRef.current) return;
     if (debouncedPrice[0] !== draftPrice[0] || debouncedPrice[1] !== draftPrice[1]) {
       return;
     }
+    isEditingPriceRef.current = false;
     if (debouncedPrice[0] !== filters.minPrice || debouncedPrice[1] !== filters.maxPrice) {
       setPriceRange(debouncedPrice[0], debouncedPrice[1]);
     }
@@ -82,6 +86,7 @@ export function ProductListingClient() {
   }, [filters, reloadKey]);
 
   const handlePriceChange = useCallback((minVal: number, maxVal: number) => {
+    isEditingPriceRef.current = true;
     setDraftPrice([minVal, maxVal]);
   }, []);
 
