@@ -4,8 +4,8 @@ A full-stack e-commerce storefront built for the WhatBytes frontend engineering 
 
 ## Live Deployment
 
-- **Frontend (Vercel):** `https://whatbytes-storefront.vercel.app` *(placeholder — replace with your deployed URL)*
-- **Backend API (Vercel):** `https://whatbytes-api.vercel.app` *(placeholder — replace with your deployed API URL)*
+- **Frontend (Vercel):** https://whatbytes-frontend-snowy.vercel.app
+- **Backend API (Vercel):** https://whatbytes-backend.vercel.app
 
 ## Tech Stack
 
