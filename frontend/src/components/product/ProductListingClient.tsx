@@ -37,12 +37,15 @@ export function ProductListingClient() {
     setDraftPrice([filters.minPrice, filters.maxPrice]);
   }, [filters.minPrice, filters.maxPrice]);
 
-  // Push debounced slider changes to URL
+  // Push debounced slider changes to URL only after debounce settles to current draftPrice
   useEffect(() => {
+    if (debouncedPrice[0] !== draftPrice[0] || debouncedPrice[1] !== draftPrice[1]) {
+      return;
+    }
     if (debouncedPrice[0] !== filters.minPrice || debouncedPrice[1] !== filters.maxPrice) {
       setPriceRange(debouncedPrice[0], debouncedPrice[1]);
     }
-  }, [debouncedPrice, filters.maxPrice, filters.minPrice, setPriceRange]);
+  }, [debouncedPrice, draftPrice, filters.maxPrice, filters.minPrice, setPriceRange]);
 
   // Fetch category metadata once
   useEffect(() => {

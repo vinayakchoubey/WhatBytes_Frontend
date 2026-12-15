@@ -25,9 +25,10 @@ function HeaderSearchBar() {
     setQuery(urlSearch);
   }, [urlSearch]);
 
-  // Apply debounced search to URL when on the listing page
+  // Apply debounced search to URL only after debounce settles to the current input
   useEffect(() => {
     if (pathname !== '/') return;
+    if (debouncedQuery !== query) return;
     if (debouncedQuery.trim() === urlSearch.trim()) return;
 
     const params = new URLSearchParams(searchParams.toString());
@@ -38,7 +39,7 @@ function HeaderSearchBar() {
     }
     const qs = params.toString();
     router.replace(qs ? `/?${qs}` : '/', { scroll: false });
-  }, [debouncedQuery, pathname, router, searchParams, urlSearch]);
+  }, [debouncedQuery, pathname, query, router, searchParams, urlSearch]);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
