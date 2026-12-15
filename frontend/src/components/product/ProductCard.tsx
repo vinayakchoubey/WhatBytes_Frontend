@@ -12,7 +12,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { memo, useEffect, useState } from 'react';
 import { Magnetic } from '@/components/ui/Magnetic';
-import { RatingStars } from '@/components/ui/RatingStars';
 import { useToastStore } from '@/components/ui/ToastProvider';
 import { formatPrice } from '@/lib/utils';
 import { useCartStore } from '@/store/useCartStore';
@@ -127,16 +126,9 @@ export const ProductCard = memo(function ProductCard({ product, index }: Product
           {product.title}
         </Link>
 
-        <div className="mt-1 flex items-center justify-between gap-2">
+        <div className="mt-1 mb-3.5">
           <span className="text-base font-bold text-ink-heading">{formatPrice(product.price)}</span>
-          <span className="text-[11px] font-medium text-ink-muted">{product.brand}</span>
         </div>
-
-        <RatingStars
-          rating={product.rating}
-          reviewsCount={product.reviewsCount}
-          className="mt-1.5 mb-3.5"
-        />
 
         <div className="mt-auto">
           <Magnetic className="w-full" strength={0.18} radius={70} disabled={product.stock <= 0}>

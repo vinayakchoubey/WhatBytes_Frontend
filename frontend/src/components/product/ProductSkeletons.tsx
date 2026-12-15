@@ -12,11 +12,7 @@ export function ProductGridSkeleton({ count = 6 }: { count?: number }) {
         >
           <div className="aspect-[4/3] w-full rounded-lg bg-surface-subtle shimmer-overlay mb-3.5" />
           <div className="h-4 w-3/4 rounded bg-surface-subtle shimmer-overlay" />
-          <div className="mt-2 flex items-center justify-between">
-            <div className="h-5 w-16 rounded bg-surface-subtle shimmer-overlay" />
-            <div className="h-3.5 w-14 rounded bg-surface-subtle shimmer-overlay" />
-          </div>
-          <div className="mt-2.5 h-3.5 w-28 rounded bg-surface-subtle shimmer-overlay mb-4" />
+          <div className="mt-2 h-5 w-16 rounded bg-surface-subtle shimmer-overlay mb-3.5" />
           <div className="h-10 w-full rounded-lg bg-surface-subtle shimmer-overlay" />
         </div>
       ))}
