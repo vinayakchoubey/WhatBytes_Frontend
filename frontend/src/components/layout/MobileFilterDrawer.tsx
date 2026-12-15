@@ -38,7 +38,7 @@ export function MobileFilterDrawer({ open, onClose, children }: MobileFilterDraw
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             onClick={onClose}
-            className="fixed inset-0 bg-ink-heading/45 backdrop-blur-xs"
+            className="fixed inset-0 bg-ink-heading/45 backdrop-blur-sm"
           />
 
           <motion.div
