@@ -14,16 +14,6 @@ import { fetchCategories, fetchProducts } from '@/lib/api';
 import { Product } from '@/types/product';
 
 const DEFAULT_CATEGORIES = ['Electronics', 'Clothing', 'Home'];
-const DEFAULT_BRANDS = [
-  'AeroWear',
-  'ApexTech',
-  'LumixPro',
-  'NordicLiving',
-  'RayCraft',
-  'SonicWave',
-  'StridePro',
-  'UrbanCraft',
-];
 
 export function ProductListingClient() {
   const { filters, setCategory, setBrand, setPriceRange, clearFilters, hasActiveFilters } =
@@ -37,7 +27,6 @@ export function ProductListingClient() {
 
   const [products, setProducts] = useState<Product[]>([]);
   const [categories, setCategories] = useState<string[]>(DEFAULT_CATEGORIES);
-  const [brands, setBrands] = useState<string[]>(DEFAULT_BRANDS);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
@@ -77,9 +66,6 @@ export function ProductListingClient() {
     fetchProducts(filters, controller.signal)
       .then((data) => {
         setProducts(data.products);
-        if (data.brands.length > 0) {
-          setBrands(data.brands);
-        }
         setLoading(false);
       })
       .catch((err: unknown) => {
@@ -106,13 +92,8 @@ export function ProductListingClient() {
     <FilterSidebar
       filters={effectiveFilters}
       categories={categories}
-      brands={brands}
       onCategoryChange={(cat) => {
         setCategory(cat);
-        setMobileFiltersOpen(false);
-      }}
-      onBrandChange={(brand) => {
-        setBrand(brand);
         setMobileFiltersOpen(false);
       }}
       onPriceChange={handlePriceChange}
